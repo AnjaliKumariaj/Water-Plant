@@ -81,4 +81,5 @@ capacityB = 5
 | Bob needs refill for plant 2 | 1 | 5 → 2 | Bob refills | 1 |
 
 
+<img width="1536" height="1024" alt="Watering Plant" src="https://github.com/user-attachments/assets/c700cc03-4e44-4c1e-9073-2c215297cde1" />
 
