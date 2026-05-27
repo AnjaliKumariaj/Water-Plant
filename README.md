@@ -1,11 +1,10 @@
-<img width="1536" height="1024" alt="Watering Plant" src="https://github.com/user-attachments/assets/34d291c0-5d97-42fc-8627-aba39238c713" />
-<img width="1536" height="1024" alt="Watering Plant" src="https://github.com/user-attachments/assets/46b41046-e001-4cb4-80e7-6690189aff24" />
-<img width="1536" height="1024" alt="Watering Plant" src="https://github.com/user-attachments/assets/18ea0414-3238-4e91-ab37-d84affccf04c" />
+
 This problem uses the Two Pointer approach along with simulation.
 
 Alice starts watering plants from the left side, while Bob starts from the right side. Both have their own watering cans with fixed capacities. Whenever they do not have enough water to water the current plant, they must refill before watering it.
 
 We maintain:
+<img width="1536" height="1024" alt="Watering Plant" src="https://github.com/user-attachments/assets/3e7188fb-18b2-4505-bf7f-229db7d7f91c" />
 
 One pointer i for Alice
 One pointer j for Bob
